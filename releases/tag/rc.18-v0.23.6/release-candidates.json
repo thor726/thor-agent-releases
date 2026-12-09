@@ -1,0 +1,88 @@
+{
+  "schema": 2,
+  "tag": "v0.23.6",
+  "commit": "d82b492bf15499d75a7bd9d94079da7acac5288b",
+  "releaseEpoch": 1796804665,
+  "archive": "rc.18-v0.23.6",
+  "packages": [
+    {
+      "arch": "aarch64",
+      "commit": "d82b492bf15499d75a7bd9d94079da7acac5288b",
+      "identity": "thor-agent",
+      "platform": "termux",
+      "tag": "v0.23.6",
+      "version": "0.23.6-1",
+      "artifact": {
+        "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/deb/thor-agent_0.23.6-1_aarch64.deb",
+        "sha256": "fc15d2dfae71696fc3bb75c95e769dc2f2965420a930ed39dc2d192f8d605f23"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "apt/dists/thor-stable/Release",
+      "sha256": "e150125094fd7777899e75fae872e41be779fac9918bc3a4291a6e6648978e9f",
+      "size": 794,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/Release"
+    },
+    {
+      "path": "apt/dists/thor-stable/main/binary-aarch64/Packages",
+      "sha256": "80967729bbaaedcf023c778c163d7c5abfcc478f3757c66054dd8a8b192c8936",
+      "size": 338,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/main/binary-aarch64/Packages"
+    },
+    {
+      "path": "apt/dists/thor-stable/main/binary-aarch64/Packages.gz",
+      "sha256": "4fa179c36c9836c75c503cf0307e8f2392c11d579fc27358ad8588b6d5e282e9",
+      "size": 270,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/main/binary-aarch64/Packages.gz"
+    },
+    {
+      "path": "apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA256/4fa179c36c9836c75c503cf0307e8f2392c11d579fc27358ad8588b6d5e282e9",
+      "sha256": "4fa179c36c9836c75c503cf0307e8f2392c11d579fc27358ad8588b6d5e282e9",
+      "size": 270,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA256/4fa179c36c9836c75c503cf0307e8f2392c11d579fc27358ad8588b6d5e282e9"
+    },
+    {
+      "path": "apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA256/80967729bbaaedcf023c778c163d7c5abfcc478f3757c66054dd8a8b192c8936",
+      "sha256": "80967729bbaaedcf023c778c163d7c5abfcc478f3757c66054dd8a8b192c8936",
+      "size": 338,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA256/80967729bbaaedcf023c778c163d7c5abfcc478f3757c66054dd8a8b192c8936"
+    },
+    {
+      "path": "apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA512/4a3e442e2f064db0a341966c84f683b768f674f3b21ee98c421f0b16a7e24de69cd73699db12ff14439e5101bc6333eb5f6fc88374dee8d08eacf5b59be534b3",
+      "sha256": "4fa179c36c9836c75c503cf0307e8f2392c11d579fc27358ad8588b6d5e282e9",
+      "size": 270,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA512/4a3e442e2f064db0a341966c84f683b768f674f3b21ee98c421f0b16a7e24de69cd73699db12ff14439e5101bc6333eb5f6fc88374dee8d08eacf5b59be534b3"
+    },
+    {
+      "path": "apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA512/aaecab769d5e25b28166d29c461ad6e52a06a38825f09abaf959a6c3d8702894afc005fa67fb026e2aa1dad39e54ce2b98032e09507adbbe6c25c38cfafb3b90",
+      "sha256": "80967729bbaaedcf023c778c163d7c5abfcc478f3757c66054dd8a8b192c8936",
+      "size": 338,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/dists/thor-stable/main/binary-aarch64/by-hash/SHA512/aaecab769d5e25b28166d29c461ad6e52a06a38825f09abaf959a6c3d8702894afc005fa67fb026e2aa1dad39e54ce2b98032e09507adbbe6c25c38cfafb3b90"
+    },
+    {
+      "path": "apt/pool/rc.18-v0.23.6/t/thor-agent_0.23.6-1_aarch64.deb",
+      "sha256": "fc15d2dfae71696fc3bb75c95e769dc2f2965420a930ed39dc2d192f8d605f23",
+      "size": 186673184,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/apt/pool/rc.18-v0.23.6/t/thor-agent_0.23.6-1_aarch64.deb"
+    },
+    {
+      "path": "deb/thor-agent_0.23.6-1_aarch64.deb",
+      "sha256": "fc15d2dfae71696fc3bb75c95e769dc2f2965420a930ed39dc2d192f8d605f23",
+      "size": 186673184,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.18-v0.23.6/deb/thor-agent_0.23.6-1_aarch64.deb"
+    }
+  ],
+  "smoke_results": {
+    "smoke-darwin-arm64": {
+      "result": "skipped"
+    },
+    "smoke-win32-arm64": {
+      "result": "skipped"
+    },
+    "smoke-win32-x64": {
+      "result": "skipped"
+    }
+  }
+}
