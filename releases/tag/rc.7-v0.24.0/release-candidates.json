@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "tag": "v0.24.0",
+  "commit": "7458415393954188711dc3f4b324cfddf1dd2f02",
+  "releaseEpoch": 1797578221,
+  "archive": "rc.7-v0.24.0",
+  "packages": [
+    {
+      "arch": "arm64",
+      "commit": "7458415393954188711dc3f4b324cfddf1dd2f02",
+      "identity": "com.thorlabs.thor-bundled",
+      "platform": "macos",
+      "receiverProtocol": 1,
+      "signed": false,
+      "tag": "v0.24.0",
+      "version": "0.24.0",
+      "artifact": {
+        "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.7-v0.24.0/ThorBundled-0.24.0-mac-arm64.zip",
+        "sha256": "acf104f0048857aaa1c59246430801101bda9674cd294cb773c3c3706b0d1d98"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "ThorBundled-0.24.0-mac-arm64.dmg",
+      "sha256": "2172c331634363833f0dc050967d5862d861c725f43bafac933bdc8f11d0520c",
+      "size": 941212185,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.7-v0.24.0/ThorBundled-0.24.0-mac-arm64.dmg"
+    },
+    {
+      "path": "ThorBundled-0.24.0-mac-arm64.dmg.blockmap",
+      "sha256": "ae857b92091b8f4b5c0d9eb6b03734b85609ce962a4da9ed6e6eb3bc17ef2ed8",
+      "size": 975100,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.7-v0.24.0/ThorBundled-0.24.0-mac-arm64.dmg.blockmap"
+    },
+    {
+      "path": "ThorBundled-0.24.0-mac-arm64.zip",
+      "sha256": "acf104f0048857aaa1c59246430801101bda9674cd294cb773c3c3706b0d1d98",
+      "size": 974418727,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.7-v0.24.0/ThorBundled-0.24.0-mac-arm64.zip"
+    },
+    {
+      "path": "ThorBundled-0.24.0-mac-arm64.zip.blockmap",
+      "sha256": "88a2646ed1a4164ace362f6d4a198ae96f5debefa02389e5a16c61c96e24f72c",
+      "size": 978109,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.7-v0.24.0/ThorBundled-0.24.0-mac-arm64.zip.blockmap"
+    },
+    {
+      "path": "arm64-stable-mac.yml",
+      "sha256": "0ac9f618385b9bb8deb495bcb9fa5b9da0ce595555ac67de9c8a50a71b9a702c",
+      "size": 389,
+      "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.7-v0.24.0/arm64-stable-mac.yml"
+    }
+  ],
+  "smoke_results": {
+    "smoke-darwin-arm64": {
+      "result": "success"
+    },
+    "smoke-win32-arm64": {
+      "result": "skipped"
+    },
+    "smoke-win32-x64": {
+      "result": "skipped"
+    }
+  }
+}
