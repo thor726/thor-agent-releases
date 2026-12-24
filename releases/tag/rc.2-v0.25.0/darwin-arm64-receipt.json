@@ -1,0 +1,23 @@
+{
+  "archive": "rc.2-v0.25.0",
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "packages": [
+    {
+      "arch": "arm64",
+      "artifact": {
+        "sha256": "d9ddc87b6d19ebb0b18be8647fc091b35f0f523a6fb496891f25e3c018702d9d",
+        "url": "https://thor726.github.io/thor-agent-releases/releases/tag/rc.2-v0.25.0/ThorBundled-0.25.0-mac-arm64.zip"
+      },
+      "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+      "identity": "com.thorlabs.thor-bundled",
+      "platform": "macos",
+      "receiverProtocol": 1,
+      "signed": false,
+      "tag": "v0.25.0",
+      "version": "0.25.0"
+    }
+  ],
+  "releaseEpoch": 1798151455,
+  "schema": 2,
+  "tag": "v0.25.0"
+}
