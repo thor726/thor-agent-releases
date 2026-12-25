@@ -1,0 +1,24 @@
+{
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "files": [
+    {
+      "path": "Store-ThorBundled-0.25.0-win-x64.msix",
+      "sha256": "e6c51cb1a4ce80d8eb41d18ecbbcf3d576f4e46e70f63de70045af17752a3898",
+      "size": 2853656612
+    },
+    {
+      "path": "ThorBundled-0.25.0-win-x64.msix",
+      "sha256": "029a58aa613c212295777831a5249082aa98a95c7ac5fbcff47832d673dccdd4",
+      "size": 2853656614
+    },
+    {
+      "path": "metadata-windows-x64.json",
+      "sha256": "a7f354f42f6ef66ab49f18325adf31027c42ef4738d57a178df8cf87b5b030a2",
+      "size": 436
+    }
+  ],
+  "name": "win32-x64",
+  "schema": 1,
+  "signed": false,
+  "tag": "rc.3-v0.25.0"
+}
