@@ -1,0 +1,39 @@
+{
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "files": [
+    {
+      "path": "ThorBundled-0.25.0-mac-arm64.dmg",
+      "sha256": "54333dcc9ce68fb5c4ebaf1f6a6e2dcd6d2021f2f855f7a6b265754083259814",
+      "size": 941817521
+    },
+    {
+      "path": "ThorBundled-0.25.0-mac-arm64.dmg.blockmap",
+      "sha256": "c44c1f98914055287ef0bec7b7db6f855da9d65186aaa2357ba5ad64f0d5ad93",
+      "size": 975950
+    },
+    {
+      "path": "ThorBundled-0.25.0-mac-arm64.zip",
+      "sha256": "d6e5304216ff7a7e5efa6b3d20842b0646407f138cd64a3562cea7f2cad539fe",
+      "size": 975022610
+    },
+    {
+      "path": "ThorBundled-0.25.0-mac-arm64.zip.blockmap",
+      "sha256": "82c4f5f8561b4ec2b0575f805c791a20aff16f040a5b2cb31df7b759e873692f",
+      "size": 977599
+    },
+    {
+      "path": "arm64-stable-mac.yml",
+      "sha256": "262dfad8976741113edfda86838d05cbefec30165f59d624946b2f744074eae8",
+      "size": 389
+    },
+    {
+      "path": "metadata-macos-arm64.json",
+      "sha256": "5acac296bb26e41e1773c4e56c33b1e862480c95e51862f05257322d0beac99e",
+      "size": 281
+    }
+  ],
+  "name": "darwin-arm64",
+  "schema": 1,
+  "signed": false,
+  "tag": "rc.3-v0.25.0"
+}
