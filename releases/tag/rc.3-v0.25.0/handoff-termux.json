@@ -1,0 +1,53 @@
+{
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "files": [
+    {
+      "path": "apt/InRelease",
+      "sha256": "21fb08231b4a64b147142eb78a74ad25c3729a88c372881d5f174a0ad6b34de3",
+      "size": 953
+    },
+    {
+      "path": "apt/Packages",
+      "sha256": "70d6bc54c48e71d9eee18222dd998a2625f106c7cc3b18bc6f499c091eb5c4b0",
+      "size": 317
+    },
+    {
+      "path": "apt/Packages.gz",
+      "sha256": "ca232e020ec4398b401fd0ec04462e596e23bf6622cf8019d91270c6c32fff51",
+      "size": 258
+    },
+    {
+      "path": "apt/Release",
+      "sha256": "3a90937372829268570ee9f105cdb886e61cfa555ab6fa0b7e83a2eb8d893517",
+      "size": 676
+    },
+    {
+      "path": "apt/Release.gpg",
+      "sha256": "3965be2d4b931e73efc1c20f950dcf1812eb6a6b8518dfcab3f354ebb1111232",
+      "size": 228
+    },
+    {
+      "path": "apt/key.asc",
+      "sha256": "74946fd9e41741c23cdf7f3b9c65578b23f10da092d61aad2ce4bea6e97af970",
+      "size": 413
+    },
+    {
+      "path": "apt/thor-agent_0.25.0-1_aarch64.deb",
+      "sha256": "f80e003ec4c966bf74e7bb928a18272c053b8a5f7d26940c42101457a9b623bf",
+      "size": 191182832
+    },
+    {
+      "path": "deb/thor-agent_0.25.0-1_aarch64.deb",
+      "sha256": "f80e003ec4c966bf74e7bb928a18272c053b8a5f7d26940c42101457a9b623bf",
+      "size": 191182832
+    },
+    {
+      "path": "metadata-termux-aarch64.json",
+      "sha256": "c813e4736f5eb251ffb7cf9aea7ebd0cba4b6ff11ae33bfd472f3eb507e0eb66",
+      "size": 230
+    }
+  ],
+  "name": "termux",
+  "schema": 1,
+  "tag": "rc.3-v0.25.0"
+}
