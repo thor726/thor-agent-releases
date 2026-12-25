@@ -1,0 +1,9 @@
+version: 0.25.0
+files:
+  - url: ThorBundled-0.25.0-mac-arm64.zip
+    sha512: i5bkIbDb/gCIcWqgpVY/1pTK82K1n9aySkHlHMWeLc1Sr696IbClrLsLVawxOvbBoEkOqf1FqspaLXbEryqKXg==
+    size: 975022610
+  - url: ThorBundled-0.25.0-mac-arm64.dmg
+    sha512: LyGxEAbnnA37d2fi49GIvDA1hwY7twRl0RltV6Ok52/HN01CrK9kkPo4Ueq8u6+bKJadcjKwsrlOW6mTYYLzTA==
+    size: 941817521
+releaseDate: '2026-12-25T02:07:57.328Z'
