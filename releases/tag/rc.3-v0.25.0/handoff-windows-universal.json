@@ -1,0 +1,19 @@
+{
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "files": [
+    {
+      "path": "Store-ThorBundled-2026.8593.1729.0-win.msixbundle",
+      "sha256": "da5c245d00514304445c1aed1abf13e5c5fb08a787ee5422f2bdaca5924e3b80",
+      "size": 4735293517
+    },
+    {
+      "path": "ThorBundled-2026.8593.1729.0-win.msixbundle",
+      "sha256": "106e413782ce7c8f115559e5c700ba928785a77d56602ba255c64f4fd7677069",
+      "size": 4735294859
+    }
+  ],
+  "name": "windows-universal",
+  "schema": 1,
+  "signed": false,
+  "tag": "rc.3-v0.25.0"
+}
