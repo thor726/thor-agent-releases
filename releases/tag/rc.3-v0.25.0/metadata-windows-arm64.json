@@ -1,0 +1,12 @@
+{
+  "applicationId": "ThorBundled",
+  "arch": "arm64",
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "executableVersion": "2026.8593.1729.0",
+  "identity": "thor726.ThorBundled",
+  "platform": "windows",
+  "publisher": "CN=Thor Labs Inc., O=Thor Labs Inc., L=Austin, S=Texas, C=US, OID.2.25.311729368913984317654407730594956997722=1",
+  "receiverProtocol": 1,
+  "tag": "v0.25.0",
+  "version": "2026.8593.1729.0"
+}
