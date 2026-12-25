@@ -1,0 +1,9 @@
+{
+  "arch": "aarch64",
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "filename": "deb/thor-agent_0.25.0-1_aarch64.deb",
+  "identity": "thor-agent",
+  "platform": "termux",
+  "tag": "v0.25.0",
+  "version": "0.25.0-1"
+}
