@@ -1,0 +1,11 @@
+{
+  "arch": "arm64",
+  "commit": "6a3b243b88c0c0fd870099906ee7c48caf5baf06",
+  "filename": "ThorBundled-0.25.0-mac-arm64.zip",
+  "identity": "com.thorlabs.thor-bundled",
+  "platform": "macos",
+  "receiverProtocol": 1,
+  "signed": false,
+  "tag": "v0.25.0",
+  "version": "0.25.0"
+}
