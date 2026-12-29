@@ -1,9 +1,9 @@
-version: 0.25.0+canary.20261229T044847Z
+version: 0.25.0+canary.20261229T082941Z
 files:
-  - url: /releases/tag/v0.25.0+canary.20261229T044847Z/ThorBundled-0.25.0+canary.20261229T044847Z-mac-arm64.zip
-    sha512: odMyP719O1ZMarVMfYphiKcVbQQ75NOTiZB2gFcWq0eWX/+/7MDqD4lsEkeU/RlKr/DEXjo5SDcivYuinLJo+g==
-    size: 977591814
-  - url: /releases/tag/v0.25.0+canary.20261229T044847Z/ThorBundled-0.25.0+canary.20261229T044847Z-mac-arm64.dmg
-    sha512: f4mHECpevXYuT3TSufgPmsa1FZYRTzad8ZVC4uO95y2M/35PA+XnOTtt9EqzrkZuzoR/s295ZogU4YLlYqwx/Q==
-    size: 942263812
-releaseDate: '2026-12-29T05:13:29.952Z'
+  - url: /releases/tag/v0.25.0+canary.20261229T082941Z/ThorBundled-0.25.0+canary.20261229T082941Z-mac-arm64.zip
+    sha512: 6m3XhLOHYF/mcLRR9Qcex4CYnNCScWhB1DO+SbbVs3awHdRyoxKSOUked5Stq7+kZhgbM7YUwAERdYHpDlvpfg==
+    size: 977591989
+  - url: /releases/tag/v0.25.0+canary.20261229T082941Z/ThorBundled-0.25.0+canary.20261229T082941Z-mac-arm64.dmg
+    sha512: QiOVDVSkQaMJVesB6QIJye/VIRKcq2RmJyIWioVOmEWGjTyW1BwmjHoJmIKyUzdE0CXwlJMR6nnD/zH5PRXkkQ==
+    size: 942651624
+releaseDate: '2026-12-29T10:24:28.338Z'
